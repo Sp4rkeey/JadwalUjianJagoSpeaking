@@ -1,1 +1,60 @@
-
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<title>Jadwal Ujian Jago Speaking 14–18 Desember 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f6f8fb;--card:#fff;--ink:#1b2433;--mut:#5b6678;--pri:#1f3a5f;--priink:#fff;--line:#c9d2e0;--hl:#e8eef6;--co:#e6f3e3;--cotx:#1d5a1c;--note:#fff4d6;--notetx:#5a4300}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10151d;--card:#18202c;--ink:#e6ebf3;--mut:#9aa7ba;--pri:#6f9bd6;--priink:#0c1118;--line:#33415a;--hl:#223049;--co:#1d3a1f;--cotx:#a8e3a4;--note:#3a3014;--notetx:#f2dc9b}}
+:root[data-theme="dark"]{--bg:#10151d;--card:#18202c;--ink:#e6ebf3;--mut:#9aa7ba;--pri:#6f9bd6;--priink:#0c1118;--line:#33415a;--hl:#223049;--co:#1d3a1f;--cotx:#a8e3a4;--note:#3a3014;--notetx:#f2dc9b}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:1100px;margin:0 auto;padding:16px}
+h1{font-size:20px;margin:0 0 2px;color:var(--pri)}.sub{color:var(--mut);font-size:13px;margin-bottom:12px}
+.btns{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:999px;cursor:pointer}
+button.on{background:var(--pri);color:var(--priink);border-color:var(--pri);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:12px 0;overflow:hidden}
+.ct{background:var(--hl);padding:8px 12px;font-weight:600;font-size:14px}
+.sc{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:640px}
+th,td{border:1px solid var(--line);padding:8px 6px;text-align:center;font-size:14px}
+th{background:var(--pri);color:var(--priink);font-size:13px}td.co,th.co{background:var(--co);color:var(--cotx);font-weight:600}th.co{background:var(--pri);color:var(--priink)}
+td.k{background:var(--co);color:var(--cotx);font-weight:600}td.l{text-align:left;font-weight:600;background:var(--hl)}
+.loc{background:var(--note);color:var(--notetx);border-radius:10px;padding:12px 14px;margin:14px 0;font-size:14px}.loc b{display:block;margin-bottom:4px}.loc p{margin:6px 0}
+@media print{.btns{display:none}body{background:#fff}}
+</style></head><body><div class="w">
+<h1>Jadwal Ujian Jago Speaking</h1>
+<div class="sub">Rotasi 7 tutor | 14–18 Desember 2026 | 6 kelas | 3 pertemuan per hari</div>
+<div class="btns" id="days"></div>
+<div class="btns" id="views"></div>
+<div class="btns" id="tutors"></div>
+<div id="out"></div></div>
+<script>
+const D={"T": ["Mr. Rafi", "Ms. Ulya", "Mr. Fadel", "Mr. Amin", "Ms. Anya", "Mr. Vito", "Mr. Ahlul"], "C": ["Edinburgh", "Liverpool", "Oxford", "London", "Cambridge", "Manchester"], "days": [[{"co": "Mr. Rafi", "cls": {"Ms. Ulya": "Cambridge", "Mr. Fadel": "Edinburgh", "Mr. Amin": "Manchester", "Ms. Anya": "London", "Mr. Vito": "Liverpool", "Mr. Ahlul": "Oxford"}}, {"co": "Ms. Ulya", "cls": {"Mr. Rafi": "Edinburgh", "Mr. Fadel": "Liverpool", "Mr. Amin": "London", "Ms. Anya": "Manchester", "Mr. Vito": "Oxford", "Mr. Ahlul": "Cambridge"}}, {"co": "Mr. Fadel", "cls": {"Mr. Rafi": "Oxford", "Ms. Ulya": "Edinburgh", "Mr. Amin": "Cambridge", "Ms. Anya": "Liverpool", "Mr. Vito": "Manchester", "Mr. Ahlul": "London"}}], [{"co": "Mr. Amin", "cls": {"Mr. Rafi": "Manchester", "Ms. Ulya": "London", "Mr. Fadel": "Oxford", "Ms. Anya": "Edinburgh", "Mr. Vito": "Cambridge", "Mr. Ahlul": "Liverpool"}}, {"co": "Ms. Anya", "cls": {"Mr. Rafi": "Cambridge", "Ms. Ulya": "Oxford", "Mr. Fadel": "London", "Mr. Amin": "Liverpool", "Mr. Vito": "Edinburgh", "Mr. Ahlul": "Manchester"}}, {"co": "Mr. Vito", "cls": {"Mr. Rafi": "London", "Ms. Ulya": "Liverpool", "Mr. Fadel": "Manchester", "Mr. Amin": "Oxford", "Ms. Anya": "Cambridge", "Mr. Ahlul": "Edinburgh"}}], [{"co": "Mr. Ahlul", "cls": {"Mr. Rafi": "Liverpool", "Ms. Ulya": "Manchester", "Mr. Fadel": "Cambridge", "Mr. Amin": "Edinburgh", "Ms. Anya": "Oxford", "Mr. Vito": "London"}}, {"co": "Mr. Rafi", "cls": {"Ms. Ulya": "Liverpool", "Mr. Fadel": "Edinburgh", "Mr. Amin": "London", "Ms. Anya": "Cambridge", "Mr. Vito": "Manchester", "Mr. Ahlul": "Oxford"}}, {"co": "Ms. Ulya", "cls": {"Mr. Rafi": "Cambridge", "Mr. Fadel": "London", "Mr. Amin": "Oxford", "Ms. Anya": "Manchester", "Mr. Vito": "Liverpool", "Mr. Ahlul": "Edinburgh"}}], [{"co": "Mr. Fadel", "cls": {"Mr. Rafi": "Liverpool", "Ms. Ulya": "London", "Mr. Amin": "Manchester", "Ms. Anya": "Edinburgh", "Mr. Vito": "Oxford", "Mr. Ahlul": "Cambridge"}}, {"co": "Mr. Amin", "cls": {"Mr. Rafi": "Manchester", "Ms. Ulya": "Cambridge", "Mr. Fadel": "Oxford", "Ms. Anya": "Liverpool", "Mr. Vito": "Edinburgh", "Mr. Ahlul": "London"}}, {"co": "Ms. Anya", "cls": {"Mr. Rafi": "Oxford", "Ms. Ulya": "Edinburgh", "Mr. Fadel": "Manchester", "Mr. Amin": "Cambridge", "Mr. Vito": "London", "Mr. Ahlul": "Liverpool"}}], [{"co": "Mr. Vito", "cls": {"Mr. Rafi": "Edinburgh", "Ms. Ulya": "Oxford", "Mr. Fadel": "Cambridge", "Mr. Amin": "Liverpool", "Ms. Anya": "London", "Mr. Ahlul": "Manchester"}}, {"co": "Mr. Ahlul", "cls": {"Mr. Rafi": "London", "Ms. Ulya": "Manchester", "Mr. Fadel": "Liverpool", "Mr. Amin": "Edinburgh", "Ms. Anya": "Oxford", "Mr. Vito": "Cambridge"}}, {"co": "Mr. Rafi", "cls": {"Ms. Ulya": "Liverpool", "Mr. Fadel": "Oxford", "Mr. Amin": "Manchester", "Ms. Anya": "Cambridge", "Mr. Vito": "London", "Mr. Ahlul": "Edinburgh"}}]]};
+const NM=["Senin, 14 Desember","Selasa, 15 Desember","Rabu, 16 Desember","Kamis, 17 Desember","Jumat, 18 Desember"];
+const SN=["Senin","Selasa","Rabu","Kamis","Jumat"];
+const TM=["10.00–11.30","15.30–17.00","19.30–21.00"];
+const AK=[["Ujian: Grammar and Writing","Ujian: Idiom and Listen to Talk","Ujian: Shocking Therapy 1","Ujian: Shocking Therapy 2","Public Speaking (gelombang/lanjutan)"],
+["Paralel: susulan Grammar and Writing (siswa IT) + Public Speaking","Paralel: susulan Idiom and Listen to Talk (siswa IT) + Public Speaking","Paralel: susulan Shocking Therapy 1 (siswa IT) + Public Speaking","Paralel: susulan Shocking Therapy 2 (siswa IT) + Public Speaking","Public Speaking lanjutan + penyelesaian ujian susulan yang tertinggal"],
+["Koreksi Grammar and Writing","Koreksi Idiom and Listen to Talk","Koreksi Shocking Therapy 1","Koreksi Shocking Therapy 2","Evaluasi akhir dan finalisasi nilai"]];
+let day=0,view="kelas",tut="Semua";
+const $=id=>document.getElementById(id);
+function btn(box,items,cur,fn){$(box).innerHTML="";items.forEach(x=>{const b=document.createElement("button");b.textContent=x[1];if(x[0]===cur)b.className="on";b.onclick=()=>fn(x[0]);$(box).appendChild(b)})}
+function tabs(){btn("days",SN.map((n,i)=>[i,n]),day,v=>{day=v;render()});
+btn("views",[["kelas","Per Kelas"],["tutor","Per Tutor"]],view,v=>{view=v;render()});
+$("tutors").style.display=view==="tutor"?"flex":"none";
+btn("tutors",["Semua",...D.T].map(x=>[x,x]),tut,v=>{tut=v;render()})}
+function cell(s,t){return s.co===t?'<td class="k">Koordinator</td>':'<td>'+s.cls[t]+'</td>'}
+function loc(d){
+if(d===4)return '<div class="loc"><b>Keterangan Jumat</b><p>Pertemuan 1 dan 2 untuk menyelesaikan Public Speaking dan ujian susulan yang masih tertinggal. Pertemuan 3 untuk evaluasi akhir, feedback, verifikasi, dan finalisasi nilai.</p></div>';
+return '<div class="loc"><b>Tatanan Lokasi</b>'+
+'<p><b style="display:inline">Pertemuan 1:</b> Aula untuk Edinburgh, Liverpool, Manchester, Oxford. Gedung Depan lantai 3 untuk Cambridge dan London. Tutor koordinator ikut mengawasi di Aula bersama kelas-kelas yang sedang ujian di sana.</p>'+
+'<p><b style="display:inline">Pertemuan 2:</b> Semua kelas kembali ke kelas masing-masing untuk Public Speaking. Siswa IT (yang tidak ikut ujian di pertemuan 1) mengerjakan susulan di Aula, diawasi tutor koordinator.</p>'+
+'<p><b style="display:inline">Pertemuan 3:</b> Semua tetap di kelas masing-masing untuk pembahasan. Tutor koordinator memberikan ujian susulan Public Speaking di Aula pada malam hari.</p></div>'}
+function render(){tabs();let h="";const S=D.days[day];
+if(view==="kelas"){S.forEach((s,i)=>{h+='<div class="card"><div class="ct">Pertemuan '+(i+1)+' ('+TM[i]+') — '+AK[i][day]+'</div><div class="sc"><table><tr>'+D.C.map(c=>'<th>'+c+'</th>').join("")+'<th class="co">Koordinator / Pengawas</th></tr><tr>'+D.C.map(c=>'<td>'+Object.keys(s.cls).find(t=>s.cls[t]===c)+'</td>').join("")+'<td class="co">'+s.co+'</td></tr></table></div></div>'});
+h+=loc(day)}
+else if(tut==="Semua"){h+='<div class="card"><div class="ct">'+NM[day]+'</div><div class="sc"><table><tr><th>Tutor</th>'+TM.map((t,i)=>'<th>Pertemuan '+(i+1)+'<br>'+t+'</th>').join("")+'</tr>'+D.T.map(t=>'<tr><td class="l">'+t+'</td>'+S.map(s=>cell(s,t)).join("")+'</tr>').join("")+'</table></div></div>'+loc(day)}
+else{h+='<div class="card"><div class="ct">Jadwal '+tut+' (Senin–Jumat)</div><div class="sc"><table><tr><th>Hari</th>'+TM.map((t,i)=>'<th>Pertemuan '+(i+1)+'<br>'+t+'</th>').join("")+'</tr>'+D.days.map((ss,d)=>'<tr><td class="l">'+SN[d]+'</td>'+ss.map(s=>cell(s,tut)).join("")+'</tr>').join("")+'</table></div></div>'}
+$("out").innerHTML=h}
+render();
+</script></body></html>
